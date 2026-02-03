@@ -22,5 +22,6 @@ The focus is on basic compute setup and network security using Security Groups.
 
 ## Notes
 This project was created as part of my AWS Cloud learning journey.
+
 ## Learning Outcome
 This project helped me understand how EC2 instances and Security Groups work together to improve basic cloud security.
