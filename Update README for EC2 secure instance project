@@ -1,0 +1,24 @@
+# AWS EC2 Secure Instance
+
+## Project Overview
+This project demonstrates how to launch and secure an Amazon EC2 instance using AWS Free Tier.
+The focus is on basic compute setup and network security using Security Groups.
+
+## What I did in this project
+- Launched an EC2 instance (Amazon Linux)
+- Configured a Security Group with restricted inbound rules
+- Allowed SSH access only from my IP
+- Verified secure access to the instance
+
+## AWS Services Used
+- Amazon EC2
+- Security Groups
+
+## Skills Demonstrated
+- AWS Compute (EC2)
+- Basic network security
+- Understanding of inbound and outbound rules
+- Hands-on AWS console usage
+
+## Notes
+This project was created as part of my AWS Cloud learning journey.
